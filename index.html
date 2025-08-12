@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>     
+        <section class="inicio">
+            <div class="logo">
+                <img src="./img/kirby-pictures-6f3961bh9tvmntwq.jpg" alt="" width="100" height="80">
+            </div>
+                
+            <div class="buscador">
+                <input type="search" name="search" id="search" placeholder="Search...">
+            </div>
+                
+            <div class="acceso_rapido">
+                <nav>
+                    <ul class="header_list">
+                        <li class="header_item"><a href="./index.html">Home</a></li>
+                        <li class="header_item">|</li>
+                        <li class="header_item"><a href="#about">About</a></li>
+                        <li class="header_item">|</li>
+                        <li class="header_item"><a href="#shop">Shop</a></li>
+                        <li class="header_item">|</li>
+                        <li class="header_item"><a href="#help">Help</a></li>
+                    </ul>            
+                </nav>
+            </div>
+                
+            <div class="carrito">
+                <button type="button">Your cart</button>
+            </div>        
+        </section>
+        
+    </header>   
+    
+    <main>
+        <div> 
+            <div class="main_menu">
+                <div class="item_menu">1. Shopping cart</div>
+                <div class="item_menu">2. Shipping Details </div>
+                <div class="item_menu active">3. Payment options</div>
+            </div>     
+            <div class="main_flex">
+                <div class="shipping_details">
+                    <h1>Payment method</h1>
+                    <aside class="radio_container">
+                        <input type="radio" name="nombre" id="1">
+                        <label for="1" class="radio_label">
+                            <div class="marker"></div>
+                            <div class="content">                    
+                                <div class="title">Credit Card</div>
+                                <div class="subtitle">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda asperiores adipisci est quisquam voluptatum ducimus cum quis aut sapiente? </div>
+                                <div class="main_selector">
+                                    <div class="selector_details">
+                                        <form action="" class="selector_details_form">
+                                            <div class="flex_selector_item">
+                                                <input type="text" class="card_number" placeholder="0000 0000 0000">
+                                                <input type="text" class="expiration_date" placeholder="MM/YY">
+                                                <input type="text" class="cvv" placeholder="CVV">
+                                            </div>
+                                            <div class="flex_selector_item special">
+                                                <input type="text" class="address" placeholder="Address">
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </label>            
+                    </aside>
+                    
+                    <aside class="radio_container">
+                        <input type="radio" name="nombre" id="2">
+                        <label for="2" class="radio_label">
+                            <div class="marker"></div>
+                            <div class="content">                    
+                                <div class="title">Paypal</div>
+                                <div class="subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, illo animi nostrum atque culpa veniam hic asperiores. Maiores quod ea, nam, enim quidem aliquid quae iure deserunt velit, harum nobis.</div>
+                            </div>
+                        </label>            
+                    </aside>
+                    <div class="flex_shipping_navigate">
+                        <button class="next_button">Next</button>
+                        <button class="cancel_button">Cancel</button>
+                    </div>
+                </div>
+                
+                <div class="summary">
+                    <h1>Summary</h1>
+                    <form action="" class="summary_form">
+                        <div class="grid_summary_div">
+                            <div class="summary_item">
+                                <img src="./img/kirby_carrito.jpg" alt="">
+                            </div>
+                            <div class="flex_summary_item_col">
+                                <label for="">Product Name</label>
+                                <label for="">$300</label>
+                            </div>
+                        </div>
+                        <div class="grid_summary_div">
+                            <div class="summary_item">
+                                <img src="./img/peluche.webp" alt="">
+                            </div>
+                            <div class="flex_summary_item_col">
+                                <label for="">Product Name</label>
+                                <label for="">$300</label>
+                            </div>
+                        </div>
+                        
+                        <div class="grid_summary_item">
+                            <a href="">HAVE A VOUCHER?</a>
+                        </div>
+
+                        <div class="summary_details">
+                            <div class="flex_summary_item">
+                                <label for="">SUBTOTAL</label>
+                                <label for="">$600</label>
+                            </div>
+                            <div class="flex_summary_item">
+                                <label for="">SHIPPING</label>
+                                <label for="">FREE</label>
+                            </div>
+                            <div class="flex_summary_item">
+                                <label for="">TAXES</label>
+                                <label for="">$13</label>
+                            </div>
+                        </div>
+
+                        <div class="flex_summary_item total">
+                            <label for="">TOTAL</label>
+                            <label for="">$613</label>
+                        </div>
+                    </form>
+                </div>        
+            </div>        
+        </div>
+    </main>
+
+</body>
+</html>
